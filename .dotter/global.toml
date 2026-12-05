@@ -1,118 +1,73 @@
+# Package definitions and host profiles. Select one OS include in local.toml.
 [helpers]
 
-[git.files]
-".gitconfig" = "~/.gitconfig"
+[git]
 
-[neovim.files]
-nvim = "~/.config/nvim"
-"fish/conf.d/neovim.fish" = "~/.config/fish/conf.d/neovim.fish"
+[neovim]
 
-[wezterm.files]
-wezterm = "~/.config/wezterm"
+[wezterm]
 
-[kitty.files]
-kitty = "~/.config/kitty"
+[kitty]
 
-[rofi.files]
-rofi = "~/.config/rofi"
+[rofi]
 
-[waybar.files]
-waybar = "~/.config/waybar"
+[waybar]
 
-[wpaperd.files]
-wpaperd = "~/.config/wpaperd"
+[wpaperd]
 
 [hyprland]
 depends = ["rofi", "waybar", "wpaperd"]
 
-[hyprland.files]
-hypr = "~/.config/hypr"
-
 [niri]
 depends = ["rofi", "waybar", "wpaperd"]
 
-[niri.files]
-niri = "~/.config/niri"
+[yabai]
 
-[yabai.files]
-yabai = "~/.config/yabai"
-skhd = "~/.config/skhd"
+[tmux]
 
-[tmux.files]
-".tmux.conf" = "~/.tmux.conf"
+[fish]
 
-[fish.files]
-"fish/config.fish" = "~/.config/fish/config.fish"
-"fish/conf.d/0-profile.fish" = "~/.config/fish/conf.d/0-profile.fish"
+[nushell]
 
-[nushell.files]
-nushell = "~/.config/nushell"
+[posh]
 
-[posh.files]
-"Microsoft.PowerShell_profile.ps1" = ""
+[colima]
 
-[colima.files]
-"fish/conf.d/colima.fish" = "~/.config/fish/conf.d/colima.fish"
+[rustup]
 
-[rustup.files]
-"fish/conf.d/0-rustup.fish" = "~/.config/fish/conf.d/0-rustup.fish"
+[flyctl]
 
-[flyctl.files]
-"fish/conf.d/flyctl.fish" = "~/.config/fish/conf.d/flyctl.fish"
+[eza]
 
-[eza.files]
-"fish/conf.d/eza.fish" = "~/.config/fish/conf.d/eza.fish"
+[fish-air]
 
-[fish-air.files]
-"fish/conf.d/0-air-profile.fish" = "~/.config/fish/conf.d/0-air-profile.fish" 
+[fnm]
 
-[fnm.files]
-"fish/conf.d/fnm.fish" = "~/.config/fish/conf.d/fnm.fish"
+[go]
 
-[go.files]
-"fish/conf.d/go.fish" = "~/.config/fish/conf.d/go.fish"
+[juliaup]
 
-[juliaup.files]
-"fish/conf.d/juliaup.fish" = "~/.config/fish/conf.d/juliaup.fish"
+[rg]
 
-[rg.files]
-"fish/conf.d/rg.fish" = "~/.config/fish/conf.d/rg.fish"
+[vcpkg]
 
-[vcpkg.files]
-"fish/conf.d/vcpkg.fish" = "~/.config/fish/conf.d/vcpkg.fish"
+[clang]
 
-[clang.files]
-"clang/.clang-format" = "~/.clang-format"
-"clang/.clangd" = "~/.clangd"
-"clang/.clang-tidy" = "~/.clang-tidy"
+[xmake]
 
-[xmake.files]
-"fish/conf.d/xmake.fish" = "~/.config/fish/conf.d/xmake.fish"
+[zoxide]
 
-[zoxide.files]
-"fish/conf.d/zoxide.fish" = "~/.config/fish/conf.d/zoxide.fish"
+[ghcup]
 
-[ghcup.files]
-"fish/conf.d/ghcup.fish" = "~/.config/fish/conf.d/ghcup.fish"
+[yazi]
 
-[yazi.files]
-yazi = "~/.config/yazi"
-"fish/conf.d/yazi.fish" = "~/.config/fish/conf.d/yazi.fish"
+[starship]
 
-[starship.files]
-"fish/conf.d/starship.fish" = "~/.config/fish/conf.d/starship.fish"
-starship = "~/.config/starship"
+[zed]
 
-[zed.files]
-"zed/settings.json" = "~/.config/zed/settings.json"
-"zed/keymap.json" = "~/.config/zed/keymap.json"
+[codium]
 
-[codium.files]
-"codium/settings.json" = "~/.config/VSCodium/User/settings.json"
-"codium/keybindings.json" = "~/.config/VSCodium/User/keybindings.json"
-
-[global-justfile.files]
-"global.just" = "~/justfile"
+[global-justfile]
 
 [unix-cli]
 depends = [
@@ -153,6 +108,7 @@ depends = [
 depends = [
     "clang",
     "codium",
+    "hyprland",
     "niri",
     "unix-cli",
     "wezterm",

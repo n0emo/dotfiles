@@ -1,0 +1,35 @@
+# windows package destinations. Included by .dotter/local.toml.
+
+[git.files]
+"git/config" = "~/.config/git/config"
+
+[neovim.files]
+"nvim" = "$LOCALAPPDATA/nvim"
+
+[wezterm.files]
+"wezterm" = "~/.config/wezterm"
+
+[nushell.files]
+"nushell" = "$APPDATA/nushell"
+
+[posh.files]
+"Microsoft.PowerShell_profile.ps1" = "~/Documents/PowerShell/Microsoft.PowerShell_profile.ps1"
+
+[clang.files]
+"clang/.clang-format" = "~/.clang-format"
+"clang/.clangd" = "$LOCALAPPDATA/clangd/config.yaml"
+"clang/.clang-tidy" = "~/.clang-tidy"
+
+[yazi.files]
+"yazi" = "$APPDATA/yazi/config"
+
+[starship.files]
+"starship/config.toml" = "~/.config/starship.toml"
+
+[zed.files]
+"zed/settings.json" = "$APPDATA/Zed/settings.json"
+"zed/keymap.json" = "$APPDATA/Zed/keymap.json"
+
+[codium.files]
+"codium/settings.json" = "$APPDATA/VSCodium/User/settings.json"
+"codium/keybindings.json" = "$APPDATA/VSCodium/User/keybindings.json"
