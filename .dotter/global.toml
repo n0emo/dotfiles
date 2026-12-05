@@ -84,6 +84,7 @@ nushell = "~/.config/nushell"
 [clang.files]
 "clang/.clang-format" = "~/.clang-format"
 "clang/.clangd" = "~/.clangd"
+"clang/.clang-tidy" = "~/.clang-tidy"
 
 [xmake.files]
 "fish/conf.d/xmake.fish" = "~/.config/fish/conf.d/xmake.fish"
