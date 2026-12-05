@@ -329,7 +329,7 @@ function configure_lsp()
   })
 
   vim.lsp.config("clangd", {
-    cmd = { "clangd", "--header-insertion=never" },
+    cmd = { "clangd", "--header-insertion=never", "--experimental-modules-support" },
   })
 
   vim.lsp.config("roslyn", {
