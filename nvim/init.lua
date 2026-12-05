@@ -106,7 +106,19 @@ function install_plugins()
 
   require("nvim-web-devicons").setup()
 
-  require("transparent").setup()
+  require("transparent").setup({
+    -- Clear popup backgrounds while preserving the completion selection.
+    extra_groups = {
+      "BlinkCmpMenu",
+      "BlinkCmpMenuBorder",
+      "BlinkCmpLabelDetail",
+      "BlinkCmpLabelDescription",
+      "BlinkCmpSource",
+      "BlinkCmpDoc",
+      "BlinkCmpDocBorder",
+      "BlinkCmpDocSeparator",
+    },
+  })
 
   require("oil").setup({
     columns = {
@@ -204,8 +216,14 @@ function install_plugins()
     },
 
     completion = {
+      menu = {
+        border = "rounded",
+      },
       documentation = {
         auto_show = true,
+        window = {
+          border = "rounded",
+        },
       },
       trigger = {
         show_on_keyword = false,
