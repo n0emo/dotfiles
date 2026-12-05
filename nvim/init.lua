@@ -306,6 +306,7 @@ end
 
 function configure_lsp()
   vim.lsp.enable({
+    "c3_ls",
     "clangd",
     "gopls",
     "html",
@@ -465,6 +466,16 @@ end
 function setup_treesitter()
   local treesitter = require("nvim-treesitter")
 
+  -- Our C3 queries require grammar nodes missing from the bundled revision.
+  -- nvim-treesitter reloads its parser table before installs and updates.
+  vim.api.nvim_create_autocmd("User", {
+    group = vim.api.nvim_create_augroup("UserTreesitterParsers", { clear = true }),
+    pattern = "TSUpdate",
+    callback = function()
+      require("nvim-treesitter.parsers").c3.install_info.revision = "a279a2fe3c3ed07b40ded315cf72de8a76236dae"
+    end,
+  })
+
   vim.api.nvim_create_autocmd("PackChanged", {
     callback = function(ev)
       local name, kind = ev.data.spec.name, ev.data.kind
@@ -481,6 +492,7 @@ function setup_treesitter()
 
   local ensureInstalled = {
     "c",
+    "c3",
     "c_sharp",
     "cpp",
     "gleam",
