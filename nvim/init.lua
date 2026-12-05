@@ -308,6 +308,7 @@ function configure_lsp()
   vim.lsp.enable({
     "c3_ls",
     "clangd",
+    "fsautocomplete",
     "gopls",
     "html",
     "jinja_lsp",
