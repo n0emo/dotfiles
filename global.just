@@ -10,7 +10,8 @@ migrate-directories out: \
     (migrate-single-directory "Code" out) \
     (migrate-single-directory "Videos" out) \
     (migrate-single-directory "Faugus" out) \
-    (migrate-single-directory "Games" out)
+    (migrate-single-directory "Games" out) \
+    (migrate-single-directory "Projects" out)
 
 # (migrate-single-directory "Music" out) \
 

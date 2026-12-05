@@ -3,4 +3,5 @@ manifest.json
 .dotter/local.toml
 .dotter/cache.toml
 .dotter/cache
+/main
 nvim.log
