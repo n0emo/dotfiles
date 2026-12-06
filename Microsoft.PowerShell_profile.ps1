@@ -1,13 +1,12 @@
 function Invoke-Environment {
     param
     (
-        # Any cmd shell command, normally a configuration batch file.
         [Parameter(Mandatory=$true)]
         [string] $Command
     )
 
     $Command = "`"" + $Command + "`""
-    cmd /c "$Command > nul 2>&1 && set" | . { process {
+    cmd.exe /c "$Command > nul 2>&1 && set" | . { process {
         if ($_ -match '^([^=]+)=(.*)') {
             [System.Environment]::SetEnvironmentVariable($matches[1], $matches[2])
         }
@@ -15,8 +14,16 @@ function Invoke-Environment {
 }
 
 function VS-Env {
-    Invoke-Environment "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat"
+    Invoke-Environment "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\Build\vcvars64.bat"
 }
 
-oh-my-posh init pwsh | Invoke-Expression
+Invoke-Expression (& { (zoxide init powershell --cmd cd | Out-String) })
 
+Remove-Alias ls -Force -ErrorAction SilentlyContinue
+function la { ls --long --all @args }
+function ls { eza --icons --hyperlink --group-directories-first @args }
+
+function rg { rg.exe --hyperlink-format=kitty @args }
+
+$env:STARSHIP_CONFIG = "$HOME\.config\starship\config.toml"
+Invoke-Expression (&starship init powershell)

@@ -7,7 +7,6 @@ local function get_appearance()
   return 'Dark'
 end
 
-
 local config = wezterm.config_builder()
 
 if get_appearance():find 'Dark' then
@@ -18,6 +17,7 @@ end
 
 config.window_background_opacity = 0.95
 config.win32_system_backdrop = "Disable"
+config.window_close_confirmation = 'NeverPrompt'
 
 config.tab_bar_at_bottom = true
 
@@ -60,7 +60,14 @@ config.keys = {
 }
 
 if wezterm.target_triple == 'x86_64-pc-windows-msvc' then
-  config.default_prog = { 'nu' }
+  config.set_environment_variables = {
+    PATH =
+      os.getenv("PATH")
+      .. ";C:\\msys64\\ucrt64\\bin"
+      .. ";C:\\msys64\\usr\\bin",
+  }
+
+  config.default_prog = { "pwsh.exe", "-NoLogo" }
 end
 
 wezterm.on("open-uri", function(window, pane, uri)
