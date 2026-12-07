@@ -35,6 +35,7 @@
 [fish.files]
 "fish/config.fish" = "~/.config/fish/config.fish"
 "fish/conf.d/0-profile.fish" = "~/.config/fish/conf.d/0-profile.fish"
+"fish/conf.d/composer.fish" = "~/.config/fish/conf.d/composer.fish"
 
 [nushell.files]
 "nushell" = "~/.config/nushell"
