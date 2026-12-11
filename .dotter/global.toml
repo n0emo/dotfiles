@@ -10,6 +10,16 @@ nvim = "~/.config/nvim"
 [wezterm.files]
 wezterm = "~/.config/wezterm"
 
+[windows-terminal.files]
+"windows-terminal/settings.json" = "~/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json"
+
+[komorebi.files]
+"komorebi/komorebi.json" = "~/komorebi.json"
+"komorebi/applications.json" = "~/applications.json"
+
+[whkd.files]
+"whkd/whkdrc" = "~/.config/whkdrc"
+
 [kitty.files]
 kitty = "~/.config/kitty"
 
@@ -163,11 +173,14 @@ depends = [
     "clang",
     "codium",
     "git",
+    "komorebi",
     "neovim",
     "nushell",
     "posh",
     "unix-cli",
     "wezterm",
+    "whkd",
+    "windows-terminal",
 ]
 
 [settings]

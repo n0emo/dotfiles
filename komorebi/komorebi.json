@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/master/schema.json",
+  "app_specific_configuration_path": "$Env:USERPROFILE/applications.json",
+  "window_hiding_behaviour": "Cloak",
+  "cross_monitor_move_behaviour": "Insert",
+  "default_workspace_padding": 6,
+  "default_container_padding": 6,
+  "monitors": [
+    {
+      "workspaces": [
+        { "name": "1", "layout": "BSP" },
+        { "name": "2", "layout": "BSP" },
+        { "name": "3", "layout": "BSP" },
+        { "name": "4", "layout": "BSP" },
+        { "name": "5", "layout": "BSP", "tile": false },
+        { "name": "6", "layout": "BSP", "tile": false },
+        { "name": "7", "layout": "BSP", "tile": false },
+        { "name": "8", "layout": "BSP", "tile": false },
+        { "name": "9", "layout": "BSP" }
+      ]
+    }
+  ]
+}

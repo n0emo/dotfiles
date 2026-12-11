@@ -22,7 +22,7 @@ config.window_close_confirmation = 'NeverPrompt'
 config.tab_bar_at_bottom = true
 
 config.font = wezterm.font {
-  family = 'JetBrains Mono',
+  family = 'JetBrainsMono Nerd Font Mono',
   harfbuzz_features = { 'calt=0', 'clig=0', 'liga=0' },
 }
 config.font_size = 14
