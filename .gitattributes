@@ -1,0 +1,7 @@
+# Keep Unix scripts and deployment configuration portable from Windows checkouts.
+*.fish text eol=lf
+*.sh text eol=lf
+*.toml text eol=lf
+*.properties text eol=lf
+*.md text eol=lf
+justfile text eol=lf

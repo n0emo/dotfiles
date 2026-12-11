@@ -3,7 +3,8 @@
 Dotter deploys `config` to `~/.config/git/config`. Git reads it automatically;
 no include in `~/.gitconfig` is needed. The Linux OS include additionally
 deploys `linux.conf` as part of the `git` package, with the libsecret credential helper. The shared config's
-relative include is ignored when that file is absent on other platforms.
+relative include is ignored when that file is absent on other platforms,
+including Termux, which uses the shared Git configuration without libsecret.
 
 `~/.gitconfig` is an ordinary, unversioned file for local settings and tools
 that run `git config --global`. The post-deploy hook creates it if missing.

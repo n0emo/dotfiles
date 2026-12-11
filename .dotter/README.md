@@ -8,8 +8,9 @@ packages = []
 ```
 
 The recipe selects `linux.toml`, `macos.toml`, or `windows.toml` according to
-the OS running Just. It preserves any existing local configuration. WSL uses
-the Linux configuration; native Windows uses the Windows configuration.
+the OS running Just, and `termux.toml` on Android or when `TERMUX_VERSION` is set.
+It preserves any existing local configuration. WSL uses the Linux configuration;
+native Windows uses the Windows configuration.
 
 Choose individual packages or a host profile before running `just deploy`:
 
@@ -18,9 +19,10 @@ Choose individual packages or a host profile before running `just deploy`:
 | `.dotter/linux.toml` | `einstein-linux` |
 | `.dotter/macos.toml` | `macbook-air` |
 | `.dotter/windows.toml` | `einstein-windows` (`ryzenpc-windows` alias) |
+| `.dotter/termux.toml` | `weierstrass-termux` |
 
 `global.toml` defines packages, dependencies, and host profiles. All file
-destinations live in the three OS includes. Include exactly one OS file;
+destinations live in the four platform includes. Include exactly one platform file;
 unsupported platform packages have no file mappings on that platform.
 Include paths are relative to the repository, where Dotter is run.
 
@@ -47,6 +49,17 @@ extra file in the regular `git` package, without a separate `git-linux` package.
 The global Justfile contains Linux/GNU-specific migration commands, so its
 package is Linux-only. It is explicitly symlinked so Dotter does not interpret
 Just's `{{ ... }}` expressions as Handlebars templates.
+
+Termux uses its own include for Unix CLI tools and the Kanagawa terminal palette,
+without the Linux desktop credential helper. Select the phone profile with:
+
+```toml
+includes = [".dotter/termux.toml"]
+packages = ["weierstrass-termux"]
+```
+
+The `termux` package deploys only the palette; `weierstrass-termux` also selects
+`unix-cli`. Existing local services such as the mDNS responder are preserved.
 
 Windows Terminal, Komorebi, and whkd are mapped only on Windows and are
 included in the Windows host profile. See `windows-terminal/README.md`

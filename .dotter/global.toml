@@ -75,6 +75,11 @@ depends = ["rofi", "waybar", "wpaperd"]
 
 [global-justfile]
 
+[termux]
+
+[weierstrass-termux]
+depends = ["termux", "unix-cli"]
+
 [unix-cli]
 depends = [
     "eza",

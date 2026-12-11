@@ -13,7 +13,11 @@ init:
         exit 0
     fi
     set -C
-    printf '%s\n' 'includes = [".dotter/{{ os() }}.toml"]' 'packages = []' > .dotter/local.toml
+    platform='{{ os() }}'
+    if [ "$platform" = android ] || [ -n "${TERMUX_VERSION:-}" ]; then
+        platform=termux
+    fi
+    printf 'includes = [".dotter/%s.toml"]\npackages = []\n' "$platform" > .dotter/local.toml
 
 [windows]
 init:

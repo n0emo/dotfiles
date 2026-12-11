@@ -1,0 +1,69 @@
+# Termux package destinations. Included by .dotter/local.toml.
+# Android uses the Unix CLI configuration without desktop credential helpers.
+
+[git.files]
+"git/config" = "~/.config/git/config"
+
+[neovim.files]
+"nvim" = "~/.config/nvim"
+"fish/conf.d/neovim.fish" = "~/.config/fish/conf.d/neovim.fish"
+
+[tmux.files]
+".tmux.conf" = "~/.tmux.conf"
+
+[fish.files]
+"fish/config.fish" = "~/.config/fish/config.fish"
+"fish/conf.d/0-profile.fish" = "~/.config/fish/conf.d/0-profile.fish"
+"fish/conf.d/composer.fish" = "~/.config/fish/conf.d/composer.fish"
+
+[nushell.files]
+"nushell" = "~/.config/nushell"
+
+[rustup.files]
+"fish/conf.d/0-rustup.fish" = "~/.config/fish/conf.d/0-rustup.fish"
+
+[flyctl.files]
+"fish/conf.d/flyctl.fish" = "~/.config/fish/conf.d/flyctl.fish"
+
+[eza.files]
+"fish/conf.d/eza.fish" = "~/.config/fish/conf.d/eza.fish"
+
+[fnm.files]
+"fish/conf.d/fnm.fish" = "~/.config/fish/conf.d/fnm.fish"
+
+[go.files]
+"fish/conf.d/go.fish" = "~/.config/fish/conf.d/go.fish"
+
+[juliaup.files]
+"fish/conf.d/juliaup.fish" = "~/.config/fish/conf.d/juliaup.fish"
+
+[rg.files]
+"fish/conf.d/rg.fish" = "~/.config/fish/conf.d/rg.fish"
+
+[vcpkg.files]
+"fish/conf.d/vcpkg.fish" = "~/.config/fish/conf.d/vcpkg.fish"
+
+[clang.files]
+"clang/.clang-format" = "~/.clang-format"
+"clang/.clangd" = "~/.config/clangd/config.yaml"
+"clang/.clang-tidy" = "~/.clang-tidy"
+
+[xmake.files]
+"fish/conf.d/xmake.fish" = "~/.config/fish/conf.d/xmake.fish"
+
+[zoxide.files]
+"fish/conf.d/zoxide.fish" = "~/.config/fish/conf.d/zoxide.fish"
+
+[ghcup.files]
+"fish/conf.d/ghcup.fish" = "~/.config/fish/conf.d/ghcup.fish"
+
+[yazi.files]
+"yazi" = "~/.config/yazi"
+"fish/conf.d/yazi.fish" = "~/.config/fish/conf.d/yazi.fish"
+
+[starship.files]
+"fish/conf.d/starship.fish" = "~/.config/fish/conf.d/starship.fish"
+"starship/config.toml" = "~/.config/starship.toml"
+
+[termux.files]
+"termux/kanagawa.properties" = "~/.termux/colors.properties"
