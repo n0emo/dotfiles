@@ -1,0 +1,99 @@
+# linux package destinations. Included by .dotter/local.toml.
+
+[git.files]
+"git/config" = "~/.config/git/config"
+"git/linux.conf" = "~/.config/git/linux.conf"
+
+[neovim.files]
+"nvim" = "~/.config/nvim"
+"fish/conf.d/neovim.fish" = "~/.config/fish/conf.d/neovim.fish"
+
+[wezterm.files]
+"wezterm" = "~/.config/wezterm"
+
+[kitty.files]
+"kitty" = "~/.config/kitty"
+
+[rofi.files]
+"rofi" = "~/.config/rofi"
+
+[waybar.files]
+"waybar" = "~/.config/waybar"
+
+[wpaperd.files]
+"wpaperd" = "~/.config/wpaperd"
+
+[hyprland.files]
+"hypr" = "~/.config/hypr"
+
+[niri.files]
+"niri" = "~/.config/niri"
+
+[tmux.files]
+".tmux.conf" = "~/.tmux.conf"
+
+[fish.files]
+"fish/config.fish" = "~/.config/fish/config.fish"
+"fish/conf.d/0-profile.fish" = "~/.config/fish/conf.d/0-profile.fish"
+"fish/conf.d/composer.fish" = "~/.config/fish/conf.d/composer.fish"
+
+[nushell.files]
+"nushell" = "~/.config/nushell"
+
+[rustup.files]
+"fish/conf.d/0-rustup.fish" = "~/.config/fish/conf.d/0-rustup.fish"
+
+[flyctl.files]
+"fish/conf.d/flyctl.fish" = "~/.config/fish/conf.d/flyctl.fish"
+
+[eza.files]
+"fish/conf.d/eza.fish" = "~/.config/fish/conf.d/eza.fish"
+
+[fnm.files]
+"fish/conf.d/fnm.fish" = "~/.config/fish/conf.d/fnm.fish"
+
+[go.files]
+"fish/conf.d/go.fish" = "~/.config/fish/conf.d/go.fish"
+
+[juliaup.files]
+"fish/conf.d/juliaup.fish" = "~/.config/fish/conf.d/juliaup.fish"
+
+[rg.files]
+"fish/conf.d/rg.fish" = "~/.config/fish/conf.d/rg.fish"
+
+[vcpkg.files]
+"fish/conf.d/vcpkg.fish" = "~/.config/fish/conf.d/vcpkg.fish"
+
+[clang.files]
+"clang/.clang-format" = "~/.clang-format"
+"clang/.clangd" = "~/.config/clangd/config.yaml"
+"clang/.clang-tidy" = "~/.clang-tidy"
+
+[xmake.files]
+"fish/conf.d/xmake.fish" = "~/.config/fish/conf.d/xmake.fish"
+
+[zoxide.files]
+"fish/conf.d/zoxide.fish" = "~/.config/fish/conf.d/zoxide.fish"
+
+[ghcup.files]
+"fish/conf.d/ghcup.fish" = "~/.config/fish/conf.d/ghcup.fish"
+
+[yazi.files]
+"yazi" = "~/.config/yazi"
+"fish/conf.d/yazi.fish" = "~/.config/fish/conf.d/yazi.fish"
+
+[starship.files]
+"fish/conf.d/starship.fish" = "~/.config/fish/conf.d/starship.fish"
+"starship/config.toml" = "~/.config/starship.toml"
+
+[zed.files]
+"zed/settings.json" = "~/.config/zed/settings.json"
+"zed/keymap.json" = "~/.config/zed/keymap.json"
+
+[codium.files]
+"codium/settings.json" = "~/.config/VSCodium/User/settings.json"
+"codium/keybindings.json" = "~/.config/VSCodium/User/keybindings.json"
+
+[global-justfile.files]
+# Just interpolation is not a Dotter template.
+"global.just" = { target = "~/justfile", type = "symbolic" }

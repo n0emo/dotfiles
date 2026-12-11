@@ -23,7 +23,11 @@ function ls { eza --icons --hyperlink --group-directories-first @args }
 
 function rg { rg.exe --hyperlink-format=kitty @args }
 
-$env:STARSHIP_CONFIG = "$HOME\.config\starship\config.toml"
+$env:STARSHIP_CONFIG = "$HOME\.config\starship.toml"
+if (-not (Test-Path -LiteralPath $env:STARSHIP_CONFIG)) {
+    # Keep existing deployments working until the OS-specific mappings are deployed.
+    $env:STARSHIP_CONFIG = "$HOME\.config\starship\config.toml"
+}
 Invoke-Expression (&starship init powershell)
 
 # Initialize after Starship so its prompt does not replace zoxide's tracking hook.

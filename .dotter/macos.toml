@@ -1,0 +1,89 @@
+# macos package destinations. Included by .dotter/local.toml.
+
+[git.files]
+"git/config" = "~/.config/git/config"
+
+[neovim.files]
+"nvim" = "~/.config/nvim"
+"fish/conf.d/neovim.fish" = "~/.config/fish/conf.d/neovim.fish"
+
+[wezterm.files]
+"wezterm" = "~/.config/wezterm"
+
+[kitty.files]
+"kitty" = "~/.config/kitty"
+
+[yabai.files]
+"yabai" = "~/.config/yabai"
+"skhd" = "~/.config/skhd"
+
+[tmux.files]
+".tmux.conf" = "~/.tmux.conf"
+
+[fish.files]
+"fish/config.fish" = "~/.config/fish/config.fish"
+"fish/conf.d/0-profile.fish" = "~/.config/fish/conf.d/0-profile.fish"
+"fish/conf.d/composer.fish" = "~/.config/fish/conf.d/composer.fish"
+
+[nushell.files]
+"nushell" = "~/Library/Application Support/nushell"
+
+[colima.files]
+"fish/conf.d/colima.fish" = "~/.config/fish/conf.d/colima.fish"
+
+[rustup.files]
+"fish/conf.d/0-rustup.fish" = "~/.config/fish/conf.d/0-rustup.fish"
+
+[flyctl.files]
+"fish/conf.d/flyctl.fish" = "~/.config/fish/conf.d/flyctl.fish"
+
+[eza.files]
+"fish/conf.d/eza.fish" = "~/.config/fish/conf.d/eza.fish"
+
+[fish-air.files]
+"fish/conf.d/0-air-profile.fish" = "~/.config/fish/conf.d/0-air-profile.fish"
+
+[fnm.files]
+"fish/conf.d/fnm.fish" = "~/.config/fish/conf.d/fnm.fish"
+
+[go.files]
+"fish/conf.d/go.fish" = "~/.config/fish/conf.d/go.fish"
+
+[juliaup.files]
+"fish/conf.d/juliaup.fish" = "~/.config/fish/conf.d/juliaup.fish"
+
+[rg.files]
+"fish/conf.d/rg.fish" = "~/.config/fish/conf.d/rg.fish"
+
+[vcpkg.files]
+"fish/conf.d/vcpkg.fish" = "~/.config/fish/conf.d/vcpkg.fish"
+
+[clang.files]
+"clang/.clang-format" = "~/.clang-format"
+"clang/.clangd" = "~/Library/Preferences/clangd/config.yaml"
+"clang/.clang-tidy" = "~/.clang-tidy"
+
+[xmake.files]
+"fish/conf.d/xmake.fish" = "~/.config/fish/conf.d/xmake.fish"
+
+[zoxide.files]
+"fish/conf.d/zoxide.fish" = "~/.config/fish/conf.d/zoxide.fish"
+
+[ghcup.files]
+"fish/conf.d/ghcup.fish" = "~/.config/fish/conf.d/ghcup.fish"
+
+[yazi.files]
+"yazi" = "~/.config/yazi"
+"fish/conf.d/yazi.fish" = "~/.config/fish/conf.d/yazi.fish"
+
+[starship.files]
+"fish/conf.d/starship.fish" = "~/.config/fish/conf.d/starship.fish"
+"starship/config.toml" = "~/.config/starship.toml"
+
+[zed.files]
+"zed/settings.json" = "~/.config/zed/settings.json"
+"zed/keymap.json" = "~/.config/zed/keymap.json"
+
+[codium.files]
+"codium/settings.json" = "~/Library/Application Support/VSCodium/User/settings.json"
+"codium/keybindings.json" = "~/Library/Application Support/VSCodium/User/keybindings.json"

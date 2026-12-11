@@ -13,7 +13,7 @@ includes = [".dotter/windows.toml"]
 Run `dotter -d deploy` to inspect the plan, then `dotter deploy` to apply it.
 Back up an existing regular `settings.json` before the first deployment; Dotter
 will otherwise skip it. The target is
-`~/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json`.
+`$LOCALAPPDATA/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json`.
 
 The font, disabled ligatures, dark/light palettes, 95% opacity without acrylic,
 PowerShell launch command, and MSYS2 PATH additions follow `wezterm/wezterm.lua`.

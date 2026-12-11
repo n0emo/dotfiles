@@ -1,0 +1,8 @@
+# Fallback for projects without their own .clang-tidy. Kept out of ~/.clangd,
+# whose ClangTidy Add/Remove would override every project's .clang-tidy.
+Checks: >
+  -*,
+  modernize-*,
+  bugprone-*,
+  cppcoreguidelines-*,
+  -cppcoreguidelines-avoid-magic-numbers
