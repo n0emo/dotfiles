@@ -323,8 +323,9 @@ function install_plugins()
 end
 
 function configure_lsp()
+  vim.lsp.enable("c3_ls", false)
   vim.lsp.enable({
-    "c3_ls",
+    "c3ls",
     "clangd",
     "fsautocomplete",
     "gopls",
