@@ -1,6 +1,10 @@
 local wezterm = require 'wezterm'
 
 local function get_appearance()
+  -- Keep KDE startup dark even if the desktop appearance isn't ready yet.
+  if os.getenv('KDE_FULL_SESSION') == 'true' then
+    return 'Dark'
+  end
   if wezterm.gui then
     return wezterm.gui.get_appearance()
   end
