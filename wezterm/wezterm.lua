@@ -71,7 +71,14 @@ if wezterm.target_triple == 'x86_64-pc-windows-msvc' then
       .. ";C:\\msys64\\usr\\bin",
   }
 
-  config.default_prog = { "pwsh.exe", "-NoLogo" }
+  -- GUI launches may omit the Microsoft Store aliases from PATH.
+  local pwsh = "pwsh.exe"
+  local appdata = os.getenv("LOCALAPPDATA")
+  local alias = "Microsoft/WindowsApps/pwsh.exe"
+  if appdata and #wezterm.glob(alias, appdata) > 0 then
+    pwsh = appdata .. "/" .. alias
+  end
+  config.default_prog = { pwsh, "-NoLogo" }
 end
 
 wezterm.on("open-uri", function(window, pane, uri)
