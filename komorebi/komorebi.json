@@ -5,6 +5,12 @@
   "cross_monitor_move_behaviour": "Insert",
   "default_workspace_padding": 6,
   "default_container_padding": 6,
+  "manage_rules": [
+    [
+      { "kind": "Exe", "id": "reaper.exe", "matching_strategy": "Equals" },
+      { "kind": "Title", "id": "REAPER v", "matching_strategy": "Contains" }
+    ]
+  ],
   "monitors": [
     {
       "workspaces": [
