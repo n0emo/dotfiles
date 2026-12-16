@@ -391,7 +391,11 @@ end
 
 function set_keymap()
   -- Basic
-  vim.keymap.set("n", "<Esc>", "<cmd>nohlsearch<CR>")
+  vim.keymap.set("n", "<Esc>", function()
+    local mc_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+    vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1)
+    vim.cmd("nohlsearch")
+  end)
 
   vim.keymap.set("i", "jk", "<Esc>", { desc = "Go to normal mode" })
   vim.keymap.set("t", "jk", "<C-\\><C-n>", { desc = "Go to normal mode" })
